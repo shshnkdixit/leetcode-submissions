@@ -111,4 +111,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2747-count-zero-request-servers](https://github.com/shshnkdixit/leetcode-submissions/tree/master/2747-count-zero-request-servers) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/shshnkdixit/leetcode-submissions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
